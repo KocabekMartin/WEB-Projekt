@@ -18,7 +18,7 @@ foreach ($prices as $price) {
 $average = $sum / $pocet;
 round($average, 2);
 
-echo "<h2>Celkova cena: $sum <br> Pocet cen: $pocet <br> Prumer za produkt: $average</h2>";
+echo "<h2>Celkova cena: $sum kc<br> Pocet cen: $pocet <br> Prumer za produkt: $average kc</h2>";
 
 echo "<br>";
 echo "<h1>C – Dražší zboží</h1>";

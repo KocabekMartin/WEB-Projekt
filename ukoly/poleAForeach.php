@@ -95,3 +95,20 @@ echo "Posledni hodnota: " . points[4];
 
 //Opraveny kod
 echo "<h2>Chyby v kodu:<br> 1.Points[4] ma byt 3 protoze se cisluje od 0 <br> 2.foreach na point ale pouzije points <br> 3.Echo points nic neudela protoze je to pole</h2>";
+echo "<br>";
+function publicMethod($Max)
+        {
+            echo "<h1>Ukol Nasobilka</h1>";
+            for ($i = 1; $i <= $Max; $i++) {
+                echo "<h1>Nasobilka - $i</h1>";
+                for ($cislo = 1; $cislo <= 10; $cislo++) { ;
+                    $vypocet = $i * $cislo;
+                    echo "<h2>$cislo * $i = $vypocet</h2>";
+                }
+                echo "<br>";
+            }
+        }
+echo publicMethod(15);
+
+
+            // Calling the public method
