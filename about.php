@@ -1,9 +1,9 @@
 <?php
-echo "Ahoj světe!<br>";
-echo "Učím se PHP.<br>";
-echo "asi jo<br>";
-$name = "martin ";
-$age = "172 ";
+echo "Ahoj jupitere!<br>";
+echo "Učím javu.<br>";
+echo "ahoj<br>";
+$name = "radek ";
+$age = "92 ";
 
 echo $name;
 echo $age;
